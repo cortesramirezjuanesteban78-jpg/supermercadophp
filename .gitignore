@@ -1,0 +1,25 @@
+# Dependencias y entorno
+vendor/
+.env
+*.env
+
+# Uploads (imágenes subidas por usuarios, no van al repo)
+uploads/productos/*.jpg
+uploads/productos/*.jpeg
+uploads/productos/*.png
+uploads/productos/*.webp
+uploads/productos/*.gif
+!uploads/productos/.gitkeep
+
+# Logs y caché
+*.log
+*.cache
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
